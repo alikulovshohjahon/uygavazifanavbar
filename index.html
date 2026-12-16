@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Navbar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-white">
+
+  <nav class="sticky top-0 z-50 w-full bg-slate-900/90 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <a href="#" class="flex items-center gap-3 text-2xl font-bold tracking-wider group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-500 to-cyan-300 flex items-center justify-center text-slate-950 shadow-lg shadow-sky-500/20 transition-transform duration-300 group-hover:rotate-6 group-hover:scale-105">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+            </svg>
+          </div>
+          <span class="bg-gradient-to-r from-white to-slate-300 bg-clip-text text-transparent group-hover:from-sky-400 group-hover:to-cyan-300 transition-all duration-300">
+            VOYAGE
+          </span>
+        </a>
+
+        <ul class="hidden md:flex items-center gap-8 font-medium">
+          <li>
+            <a href="#" class="relative py-2 text-slate-300 hover:text-white transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-sky-400 after:transition-all after:duration-300 hover:after:w-full">
+              Bosh sahifa
+            </a>
+          </li>
+          <li>
+            <a href="#" class="relative py-2 text-slate-300 hover:text-white transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-sky-400 after:transition-all after:duration-300 hover:after:w-full">
+              Yo‘nalishlar
+            </a>
+          </li>
+          <li>
+            <a href="#" class="relative py-2 text-slate-300 hover:text-white transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-sky-400 after:transition-all after:duration-300 hover:after:w-full">
+              Turlar
+            </a>
+          </li>
+          <li>
+            <a href="#" class="relative py-2 text-slate-300 hover:text-white transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-sky-400 after:transition-all after:duration-300 hover:after:w-full">
+              Xizmatlar
+            </a>
+          </li>
+          <li>
+            <a href="#" class="relative py-2 text-slate-300 hover:text-white transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-sky-400 after:transition-all after:duration-300 hover:after:w-full">
+              Aloqa
+            </a>
+          </li>
+        </ul>
+
+        <div class="hidden md:flex items-center gap-4">
+          <a href="#" class="text-slate-300 hover:text-sky-400 font-medium transition-colors duration-300">
+            Kirish
+          </a>
+          <a href="#" class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold px-5 py-2.5 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-sky-500/30 active:scale-95">
+            Bron qilish
+          </a>
+        </div>
+
+        <button id="menu-btn" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition-colors focus:outline-none">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-t border-slate-800 px-4 pt-3 pb-6">
+      <ul class="flex flex-col gap-1 font-medium">
+        <li>
+          <a href="#" class="block px-4 py-2.5 rounded-lg text-slate-300 hover:text-sky-400 hover:bg-slate-800/70 hover:pl-6 transition-all duration-300">
+            Bosh sahifa
+          </a>
+        </li>
+        <li>
+          <a href="#" class="block px-4 py-2.5 rounded-lg text-slate-300 hover:text-sky-400 hover:bg-slate-800/70 hover:pl-6 transition-all duration-300">
+            Yo‘nalishlar
+          </a>
+        </li>
+        <li>
+          <a href="#" class="block px-4 py-2.5 rounded-lg text-slate-300 hover:text-sky-400 hover:bg-slate-800/70 hover:pl-6 transition-all duration-300">
+            Turlar
+          </a>
+        </li>
+        <li>
+          <a href="#" class="block px-4 py-2.5 rounded-lg text-slate-300 hover:text-sky-400 hover:bg-slate-800/70 hover:pl-6 transition-all duration-300">
+            Xizmatlar
+          </a>
+        </li>
+        <li>
+          <a href="#" class="block px-4 py-2.5 rounded-lg text-slate-300 hover:text-sky-400 hover:bg-slate-800/70 hover:pl-6 transition-all duration-300">
+            Aloqa
+          </a>
+        </li>
+      </ul>
+      <div class="mt-4 pt-4 border-t border-slate-800 flex flex-col gap-3 px-2">
+        <a href="#" class="text-center py-2.5 rounded-full border border-slate-700 text-slate-300 hover:border-sky-400 hover:text-sky-400 font-medium transition-colors duration-300">
+          Kirish
+        </a>
+        <a href="#" class="text-center bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold py-2.5 rounded-full transition-colors duration-300">
+          Bron qilish
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      menuIcon.setAttribute('d', isOpen 
+        ? 'M6 18L18 6M6 6l12 12' 
+        : 'M4 6h16M4 12h16M4 18h16'
+      );
+    });
+  </script>
+
+</body>
+</html>
